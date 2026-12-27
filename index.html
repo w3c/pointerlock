@@ -818,8 +818,8 @@
               // send a synthetic click
               var ee = document.createEvent("MouseEvents");
               ee._isSynthetic = true;
-              x = myCursor.x;
-              y = myCursor.y;
+              var x = myCursor.x;
+              var y = myCursor.y;
               ee.initMouseEvent("click", true, true, null, 1,
                                 x + e.screenX - e.clientX,
                                 y + e.screenY - e.clientY,
